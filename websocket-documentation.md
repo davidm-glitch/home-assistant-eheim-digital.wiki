@@ -151,7 +151,7 @@ Tha Data sent by EHEIM Digital devices comes via websocket. Here are 2 examples 
 
 `{"title":"START_FILTER_NORMAL_MODE_WITH_COMP","to":"<MAC_ADDRESS>","flow_rate":<NEW_VALUE>,"from":"USER"}`
 
-<sub>flow_rate means steps from 0 to 8</sub>
+<sub>flow_rate means steps from 0 to 10</sub>
 
 <b>Change mode to `bio` or change values</b>
 
