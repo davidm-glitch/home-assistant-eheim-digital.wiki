@@ -1,3 +1,35 @@
+# EHEIM LED Control+e
+
+# EHEIM theromcontrol+ e
+<details>
+<summary>
+<b>Change any value</b>
+</summary>
+
+There will always be sent the same message
+
+```json
+{
+  "title": "SET_EHEATER_PARAM",
+  "to": "<MAC_ADDRESS>",
+  "mUnit": "<NEW_VALUE>",
+  "sollTemp": "<NEW_VALUE>",
+  "active": "<NEW_VALUE>",
+  "hystLow": "<NEW_VALUE>",
+  "hystHigh": "<NEW_VALUE>",
+  "offset": "<NEW_VALUE>",
+  "mode": "<NEW_VALUE>",
+  "sync": "<MAC_ADDRESS>",
+  "partnerName": "<NAME>",
+  "dayStartT": "<NEW_VALUE>",
+  "nightStartT": "<NEW_VALUE>",
+  "nReduce": "<NEW_VALUE>",
+  "from": "USER"
+}
+```
+
+</details>
+
 # EHEIM professionel 5e 
 
 <details>
@@ -104,37 +136,9 @@
 </details>
   
 
-# EHEIM theromcontrol +e
-<details>
-<summary>
-<b>Change any value</b>
-</summary>
 
-There will always be sent the same message
 
-```json
-{
-  "title": "SET_EHEATER_PARAM",
-  "to": "<MAC_ADDRESS>",
-  "mUnit": "<NEW_VALUE>",
-  "sollTemp": "<NEW_VALUE>",
-  "active": "<NEW_VALUE>",
-  "hystLow": "<NEW_VALUE>",
-  "hystHigh": "<NEW_VALUE>",
-  "offset": "<NEW_VALUE>",
-  "mode": "<NEW_VALUE>",
-  "sync": "<MAC_ADDRESS>",
-  "partnerName": "<NAME>",
-  "dayStartT": "<NEW_VALUE>",
-  "nightStartT": "<NEW_VALUE>",
-  "nReduce": "<NEW_VALUE>",
-  "from": "USER"
-}
-```
-
-</details>
-
-# Autofeeder+
+# EHEIM Autofeeder+
 
 <details>
 <summary>
