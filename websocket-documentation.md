@@ -7,118 +7,209 @@ Tha Data sent by EHEIM Digital devices comes via websocket.
 <b>EHEIM LED control+e</b>
 </summary>
 
+## CCV
+
+Request
 ```json
-[
-    {
-        "title": "CCV",
-        "from": "<MAC_ADDRESS>",
-        "currentValues": [
-            1,
+{
+    "title": "REQ_DYCL",
+    "to": "<MAC_ADDRESS>",
+    "from": "USER"
+}
+```
+
+Response
+```json
+{
+    "title": "CCV",
+    "from": "<MAC_ADDRESS>",
+    "currentValues": [
+        1,
+        0,
+        0
+    ],
+    "to": "USER"
+}
+```
+
+## Acclimate
+
+Request
+```json
+{
+    "title": "GET_ACCL",
+    "to": "<MAC_ADDRESS>",
+    "from": "USER"
+}
+```
+
+Response
+```json
+{
+    "title": "ACCLIMATE",
+    "from": "<MAC_ADDRESS>",
+    "duration": 30,
+    "intensityReduction": 50,
+    "currentAcclDay": 0,
+    "acclActive": false,
+    "pause": false,
+    "to": "USER"
+}
+```
+
+## DYCL
+
+Request
+```json
+{
+    "title": "GET_DYCL",
+    "to": "<MAC_ADDRESS>",
+    "from": "USER"
+}
+```
+
+Response
+```json
+{
+    "title": "DYCL",
+    "from": "<MAC_ADDRESS>",
+    "configuration": [
+        [
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            900,
+            0,
+            0,
+            0
+        ],
+        [
+            960,
+            100,
+            100,
+            100
+        ],
+        [
+            1260,
+            100,
+            100,
+            100
+        ],
+        [
+            1320,
+            0,
+            0,
+            0
+        ],
+        [
+            1440,
+            0,
             0,
             0
         ]
-    },
-    {
-        "title": "MOON",
-        "from": "<MAC_ADDRESS>",
-        "maxmoonlight": 40,
-        "minmoonlight": 10,
-        "moonColor": [
+    ],
+    "to": "USER"
+}
+```
+
+## Moon
+
+Request
+```json
+{
+    "title": "GET_MOON",
+    "to": "<MAC_ADDRESS>",
+    "from": "USER"
+}
+```
+
+Response
+```json
+{
+    "title": "MOON",
+    "from": "<MAC_ADDRESS>",
+    "maxmoonlight": 40,
+    "minmoonlight": 10,
+    "moonColor": [
+        0,
+        68,
+        75
+    ],
+    "moonlightActive": true,
+    "moonlightCycle": true,
+    "to": "USER"
+}
+```
+
+## Cloud
+
+Request
+```json
+{
+    "title": "GET_CLOUD",
+    "to": "<MAC_ADDRESS>",
+    "from": "USER"
+}
+```
+
+Response
+```json
+{
+    "title": "CLOUD",
+    "from": "<MAC_ADDRESS>",
+    "probability": 35,
+    "maxAmount": 100,
+    "minIntensity": 60,
+    "maxIntensity": 100,
+    "minDuration": 120,
+    "maxDuration": 600,
+    "cloudActive": true,
+    "mode": 2,
+    "to": "USER"
+}
+```
+
+## Description
+
+Request
+```json
+{
+    "title": "GET_DSCRPTN",
+    "to": "<MAC_ADDRESS>",
+    "from": "USER"
+}
+```
+
+Response
+```json
+{
+    "title": "DSCRPTN",
+    "from": "<MAC_ADDRESS>",
+    "description": "confId:7;expMode:false;start:900;end:1320;sunrise:60;sunset:60;intensity:45;individual:true;intensities:100,100,100",
+    "scene": 0,
+    "effectDuration": 1440,
+    "rainbow": 1,
+    "colors": [
+        [
             0,
-            68,
-            75
+            173,
+            192,
+            33849,
+            0
         ],
-        "moonlightActive": true,
-        "moonlightCycle": true
-    },
-    {
-        "title": "CLOUD",
-        "from": "<MAC_ADDRESS>",
-        "probability": 35,
-        "maxAmount": 100,
-        "minIntensity": 60,
-        "maxIntensity": 100,
-        "minDuration": 120,
-        "maxDuration": 600,
-        "cloudActive": true,
-        "mode": 2
-    },
-    {
-        "title": "ACCLIMATE",
-        "from": "<MAC_ADDRESS>",
-        "duration": 30,
-        "intensityReduction": 50,
-        "currentAcclDay": 0,
-        "acclActive": false,
-        "pause": false
-    },
-    {
-        "title": "DSCRPTN",
-        "from": "<MAC_ADDRESS>",
-        "description": "confId:7;expMode:false;start:900;end:1320;sunrise:60;sunset:60;intensity:45;individual:true;intensities:100,100,100",
-        "scene": 0,
-        "effectDuration": 1440,
-        "rainbow": 1,
-        "colors": [
-            [
-                0,
-                173,
-                192,
-                33849,
-                0
-            ],
-            [
-                255,
-                0,
-                0,
-                0,
-                0
-            ]
+        [
+            255,
+            0,
+            0,
+            0,
+            0
         ]
-    },
-    {
-        "title": "DYCL",
-        "from": "<MAC_ADDRESS>",
-        "configuration": [
-            [
-                0,
-                0,
-                0,
-                0
-            ],
-            [
-                900,
-                0,
-                0,
-                0
-            ],
-            [
-                960,
-                100,
-                100,
-                100
-            ],
-            [
-                1260,
-                100,
-                100,
-                100
-            ],
-            [
-                1320,
-                0,
-                0,
-                0
-            ],
-            [
-                1440,
-                0,
-                0,
-                0
-            ]
-        ]
-    }
-]
+    ],
+    "to": "USER"
+}
 ```
 
 </details> 
@@ -128,6 +219,16 @@ Tha Data sent by EHEIM Digital devices comes via websocket.
 <b>EHEIM thermocontrol+ e 300</b>
 </summary>
 
+Request
+```json
+{
+    "title": "GET_EHEATER_DATA",
+    "to": "<MAC_ADDRESS>",
+    "from": "USER"
+}
+```
+
+Response
 ```json
 {
   "active": 1,
@@ -180,7 +281,17 @@ Tha Data sent by EHEIM Digital devices comes via websocket.
 <summary>
 <b>EHEIM professionel 5e 700</b>
 </summary>
-  
+ 
+Request
+```json
+{
+    "title": "GET_FILTER_DATA",
+    "to": "<MAC_ADDRESS>",
+    "from": "USER"
+}
+```
+
+Response
 ```json
 {
   "actualTime": 2784,
