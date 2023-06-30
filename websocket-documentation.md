@@ -1,6 +1,127 @@
 # Receiving Websocket Data
 
-Tha Data sent by EHEIM Digital devices comes via websocket. Here are 2 examples of device data that I have available:
+Tha Data sent by EHEIM Digital devices comes via websocket.
+
+<details>
+<summary>
+<b>EHEIM LED control+e</b>
+</summary>
+
+```json
+[
+    {
+        "title": "CCV",
+        "from": "<MAC_ADDRESS>",
+        "currentValues": [
+            1,
+            0,
+            0
+        ]
+    },
+    {
+        "title": "MOON",
+        "from": "<MAC_ADDRESS>",
+        "maxmoonlight": 40,
+        "minmoonlight": 10,
+        "moonColor": [
+            0,
+            68,
+            75
+        ],
+        "moonlightActive": true,
+        "moonlightCycle": true
+    },
+    {
+        "title": "CLOUD",
+        "from": "<MAC_ADDRESS>",
+        "probability": 35,
+        "maxAmount": 100,
+        "minIntensity": 60,
+        "maxIntensity": 100,
+        "minDuration": 120,
+        "maxDuration": 600,
+        "cloudActive": true,
+        "mode": 2
+    },
+    {
+        "title": "ACCLIMATE",
+        "from": "<MAC_ADDRESS>",
+        "duration": 30,
+        "intensityReduction": 50,
+        "currentAcclDay": 0,
+        "acclActive": false,
+        "pause": false
+    },
+    {
+        "title": "DSCRPTN",
+        "from": "<MAC_ADDRESS>",
+        "description": "confId:7;expMode:false;start:900;end:1320;sunrise:60;sunset:60;intensity:45;individual:true;intensities:100,100,100",
+        "scene": 0,
+        "effectDuration": 1440,
+        "rainbow": 1,
+        "colors": [
+            [
+                0,
+                173,
+                192,
+                33849,
+                0
+            ],
+            [
+                255,
+                0,
+                0,
+                0,
+                0
+            ]
+        ]
+    },
+    {
+        "title": "DYCL",
+        "from": "<MAC_ADDRESS>",
+        "configuration": [
+            [
+                0,
+                0,
+                0,
+                0
+            ],
+            [
+                900,
+                0,
+                0,
+                0
+            ],
+            [
+                960,
+                100,
+                100,
+                100
+            ],
+            [
+                1260,
+                100,
+                100,
+                100
+            ],
+            [
+                1320,
+                0,
+                0,
+                0
+            ],
+            [
+                1440,
+                0,
+                0,
+                0
+            ]
+        ]
+    }
+]
+```
+
+</details> 
 
 <details>
 <summary>
