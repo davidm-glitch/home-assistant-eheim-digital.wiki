@@ -1,11 +1,8 @@
-# Requesting Websocket Data
-
+# EHEIM LED control+e
 <details>
 <summary>
-<b>EHEIM LED control+e</b>
+<b>CCV</b>
 </summary>
-
-## CCV
 
 Request
 ```json
@@ -29,10 +26,14 @@ Response
     "to": "USER"
 }
 ```
+</details>
 
-## Acclimate
-
+<details>
+<summary>
+<b>Acclimate</b>
+</summary>
 Request
+
 ```json
 {
     "title": "GET_ACCL",
@@ -54,8 +55,12 @@ Response
     "to": "USER"
 }
 ```
+</details>
 
-## DYCL
+<details>
+<summary>
+<b>DYCL</b>
+</summary>
 
 Request
 ```json
@@ -112,8 +117,12 @@ Response
     "to": "USER"
 }
 ```
+</details>
 
-## Moon
+<details>
+<summary>
+<b>Moon</b>
+</summary>
 
 Request
 ```json
@@ -141,8 +150,12 @@ Response
     "to": "USER"
 }
 ```
+</details>
 
-## Cloud
+<details>
+<summary>
+<b>Cloud</b>
+</summary>
 
 Request
 ```json
@@ -169,8 +182,12 @@ Response
     "to": "USER"
 }
 ```
+</details>
 
-## Description
+<details>
+<summary>
+<b>Description</b>
+</summary>
 
 Request
 ```json
@@ -209,12 +226,13 @@ Response
     "to": "USER"
 }
 ```
-
 </details> 
+
+# EHEIM thermocontrol+ e 300
 
 <details>
 <summary>
-<b>EHEIM thermocontrol+ e 300</b>
+<b>Eheater data</b>
 </summary>
 
 Request
@@ -249,8 +267,12 @@ Response
   "to": "USER"
 }
 ```
+</details>
 
+<details>
+<summary>
 <b>Explanation of values</b>
+</summary>
 
 | Key | Type | Mode | Meaning |
 | --- | --- | --- | --- |
@@ -275,11 +297,13 @@ Response
 
 </details>
 
+# EHEIM professionel 5e 700
+
 <details>
 <summary>
-<b>EHEIM professionel 5e 700</b>
+<b>Filter data</b>
 </summary>
- 
+
 Request
 ```json
 {
@@ -323,9 +347,13 @@ Response
   "version": 78
 }
 ```
-    
+</details>
+
+<details>
+<summary>
 <b>Explanation of values</b>
-    
+</summary>
+
 | Key | Type | Mode | Meaning |
 | --- | --- | --- | --- |
 | `actualTime` | `int` | all | operating time in minutes |
