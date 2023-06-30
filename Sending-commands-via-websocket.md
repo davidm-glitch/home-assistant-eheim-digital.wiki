@@ -37,6 +37,70 @@
 ```
 </details>
 
+<details>
+<summary>
+<b>Change moonlight settings</b>
+</summary>
+
+```json
+{
+  "title": "MOON",
+  "to": "<MAC_ADDRESS>",
+  "minmoonlight": 10,
+  "maxmoonlight": 40,
+  "moonlightActive": 1,
+  "moonlightCycle": 1,
+  "moonColor": [
+    0,
+    68,
+    75
+  ],
+  "from": "USER"
+}
+```
+</details>
+
+<details>
+<summary>
+<b>Change acclimate settings</b>
+</summary>
+
+```json
+{
+  "title": "ACCLIMATE",
+  "to": "<MAC_ADDRESS>",
+  "duration": 30,
+  "intensityReduction": 50,
+  "currentAcclDay": 0,
+  "acclActive": true,
+  "pause": false,
+  "from": "USER"
+}
+```
+</details>
+
+<details>
+<summary>
+<b>Change cloud settings</b>
+</summary>
+
+```json
+{
+  "title": "CLOUD",
+  "to": "<MAC_ADDRESS>",
+  "probability": 35,
+  "maxAmount": 100,
+  "minIntensity": 60,
+  "maxIntensity": 100,
+  "minDuration": 120,
+  "maxDuration": 600,
+  "cloudActive": 1,
+  "mode": 2,
+  "from": "USER"
+}
+```
+</details>
+
 # EHEIM theromcontrol+ e
 <details>
 <summary>
