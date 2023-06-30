@@ -1,4 +1,41 @@
-# EHEIM LED Control+e
+# EHEIM LEDcontrol+e
+<details>
+<summary>
+<b>Turn on light</b>
+</summary>
+
+```json
+{
+  "title": "CCV-SW",
+  "to": "<MAC_ADDRESS>",
+  "currentValues": [
+    100,
+    100,
+    100
+  ],
+  "from": "USER"
+}
+```
+</details>
+
+<details>
+<summary>
+<b>Turn off light</b>
+</summary>
+
+```json
+{
+  "title": "CCV-SW",
+  "to": "<MAC_ADDRESS>",
+  "currentValues": [
+    0,
+    0,
+    0
+  ],
+  "from": "USER"
+}
+```
+</details>
 
 # EHEIM theromcontrol+ e
 <details>
