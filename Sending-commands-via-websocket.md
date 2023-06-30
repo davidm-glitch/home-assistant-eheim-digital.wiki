@@ -1,5 +1,3 @@
-# Sending Websocket Commands
-
 <details>
 <summary>
 <b>External filters</b>
