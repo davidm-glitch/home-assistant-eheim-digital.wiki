@@ -228,7 +228,7 @@ Response
 ```
 </details> 
 
-# EHEIM thermocontrol+ e 300
+# EHEIM thermocontrol+ e
 
 <details>
 <summary>
@@ -297,7 +297,7 @@ Response
 
 </details>
 
-# EHEIM professionel 5e 700
+# EHEIM professionel 5e
 
 <details>
 <summary>
