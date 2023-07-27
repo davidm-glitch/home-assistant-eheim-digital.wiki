@@ -386,3 +386,54 @@ Response
 | `version` | `int` | all | unknown |
 
 </details>
+
+# EHEIM pH control+e
+
+<details>
+<summary>
+<b>PH Data</b>
+</summary>
+
+Request
+```json
+{
+    ?
+}
+```
+
+Response
+```json
+{
+  "acclimatization": 0,
+  "active": 1,
+  "alertState": 0,
+  "dayStartT": 450,
+  "expert": 0,
+  "from": "<MAC_ADDRESS>",
+  "hystHigh": 1,
+  "hystLow": 1,
+  "isPH": 68,
+  "kH": 6,
+  "mode": 1,
+  "nReduce": -7,
+  "nightStartT": 1320,
+  "offset": 0,
+  "partnerName": "",
+  "schedule": [
+    [
+      450,
+      70
+    ],
+    [
+      1380,
+      74
+    ]
+  ],
+  "serviceTime": 58,
+  "sollPH": 68,
+  "sync": "",
+  "title": "PH_DATA",
+  "valveIsActive": 0
+}
+```
+</details>
