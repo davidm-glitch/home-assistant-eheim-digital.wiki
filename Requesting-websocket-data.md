@@ -396,8 +396,10 @@ Response
 
 Request
 ```json
-{
-    ?
+{ 
+  "title": "GET_PH_DATA", 
+  "to": "<MAC_ADDRESS>", 
+  "from": "USER" 
 }
 ```
 
